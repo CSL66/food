@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>晚餐转盘 - 随机选择器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>晚餐转盘</h1>
+        <p>点击转盘开始旋转，让命运决定今晚吃什么！</p>
+
+        <div class="wheel-container">
+            <div class="wheel" id="wheel"></div>
+            <div id="pointerRotator" class="pointer-rotator">
+                <div class="wheel-pointer"></div>
+                <div class="pointer-center"></div>
+            </div>
+        </div>
+
+        <button class="spin-button" id="spinButton">开始旋转</button>
+        <div class="result" id="result"></div>
+
+        <div class="custom-options">
+            <h3>自定义选项</h3>
+            <input type="text" id="newOption" placeholder="输入新的食物选项">
+            <button id="addOption">添加选项</button>
+            <button id="resetOptions">重置为默认</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
